@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# MISER — Python dependencies
+#
+#   pip install -r requirements.txt
+#
+# This covers the MISER client only. The two servers it talks to — pyghidra-lite
+# (the Ghidra MCP server) and your local model server (mlx_lm / ollama / llama.cpp)
+# — are installed separately; see the README.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# REQUIRED — MISER talks to pyghidra-lite over MCP (SSE).
+mcp>=1.0.0
+
+# OPTIONAL — decompiled-C compaction (compact_ghidra.py). If these are missing,
+# MISER simply skips the compaction step and keeps working.
+tree-sitter>=0.21
+tree-sitter-c>=0.21
+
+# OPTIONAL (macOS) — real GNU readline so the colored prompt renders and arrow-key
+# history edits align correctly. On Linux the built-in readline already works.
+gnureadline>=8.1 ; sys_platform == "darwin"
