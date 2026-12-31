@@ -1,10 +1,6 @@
 <div align="center">
 
-# MISER
-
-**M**inimal-**I**nference **S**ignature **E**ngine for **R**E
-
-*The model is the expensive part — spend it last, and least.*
+<img src="assets/miser-banner.svg" alt="MISER — Minimal-Inference Signature Engine for RE" width="820">
 
 </div>
 
