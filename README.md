@@ -229,9 +229,11 @@ them C-runtime and library noise. `set anchor` is how MISER finds the code **the
 wrote** and throws the rest away.
 
 ```text
-MISER> set anchor "Enter flag:"
+MISER> strings flag             # browse strings in the file (local), filtered
+MISER> set anchor "Enter flag:" # anchor on one of them
 ```
 
+Use `strings [substring]` to list anchorable strings straight from the file, then pick one.
 Given a string you know the program uses (a prompt, an error message, a banner), MISER:
 
 1. **Finds** the function(s) that reference that string. If pyghidra-lite's string search misses it,
@@ -282,6 +284,7 @@ Each of these writes the same author/target list that `scan` then consumes.
 | `obf <func>` | classify a function as clean vs obfuscated (anti-disasm detector) |
 | `xref <name>` | who calls / is called by a function |
 | `named` | list functions with real (non-`FUN_`) names — usable xref seeds |
+| `strings [substring] [N]` | list candidate anchor strings from the file (local); pick one for `set anchor` |
 | `models` | list models the server offers |
 | `model on \| off` | toggle LLM answers (off = just print the bundle) |
 | `status` | show current binary / model / settings |
