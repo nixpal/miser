@@ -21,6 +21,13 @@ locate  →  narrow  →  (minify)  →  ask the model  →  verify
  scan      carve       aliases      small & local     grep the answer
 ```
 
+## Interface
+
+<div align="left">
+
+<img src="assets/gui.png" alt="MISER — Minimal-Inference Signature Engine for RE" width="820">
+
+</div>
 ---
 
 ## Table of contents
